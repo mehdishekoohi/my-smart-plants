@@ -1,7 +1,51 @@
+# Virtual environments
 .venv
+venv/
+env/
+ENV/
+
+# IDE
 .idea
+.vscode/
+*.swp
+*.swo
+*~
+
+# Python
 */__pycache__/
-__pycache__
+__pycache__/
 *.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# Type checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Temporary files
 tmp.py
+*.log
+email_output.html
+
+# Environment variables
 sendgrid.env
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
